@@ -1,0 +1,15 @@
+{
+  "name": "tullydesk-chat",
+  "version": "1.0.0",
+  "displayName": "TullyDesk Chat",
+  "description": "Work with your TullyDesk Chat website chat and inbox from Claude: catch up on chats that need a person, draft replies from your own knowledge, fill gaps in what your AI assistant knows, and get a weekly report. Claude asks before sending or changing anything.",
+  "author": { "name": "Pilotwise, Inc", "url": "https://pilotwise.com" },
+  "homepage": "https://chat.tullydesk.com/integrations/claude",
+  "license": "MIT",
+  "keywords": ["chat", "live chat", "website chat", "inbox", "leads", "crm", "ai assistant", "tullydesk"],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://chat.tullydesk.com/privacy",
+  "repository": "https://github.com/pilotwise-ai/tullydesk-chat-claude-plugin",
+  "documentationUrl": "https://chat.tullydesk.com/integrations/claude",
+  "termsOfServiceUrl": "https://chat.tullydesk.com/terms"
+}
