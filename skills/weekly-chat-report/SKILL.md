@@ -1,6 +1,6 @@
 ---
 name: weekly-chat-report
-description: Summarize how a TullyDesk Chat account is doing over 7, 30 or 90 days compared with the period before: chats, leads, AI answers, handoffs and response times. Use when the user asks for a report, numbers, trends or how the chat is performing.
+description: "Summarize how a TullyDesk Chat account is doing over 7, 30 or 90 days compared with the period before, covering chats, leads, AI answers, handoffs and response times. Use when the user asks for a report, numbers, trends or how the chat is performing."
 ---
 
 # Weekly chat report
