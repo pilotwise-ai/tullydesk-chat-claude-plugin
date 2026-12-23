@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tullydesk-chat": {
+      "type": "http",
+      "url": "https://chat.tullydesk.com/mcp"
+    }
+  }
+}
